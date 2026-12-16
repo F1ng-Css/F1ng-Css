@@ -116,20 +116,6 @@ flowchart LR
 
 ---
 
-## 🧊 Mi actividad en 3D
-<p align="center">
-  <img src="https://raw.githubusercontent.com/F1ng-Css/F1ng-Css/main/profile-3d-contrib/profile-night-rainbow.svg" alt="Contribuciones en 3D de F1ng-Css" width="100%" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/F1ng-Css/F1ng-Css/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/F1ng-Css/F1ng-Css/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/F1ng-Css/F1ng-Css/output/github-snake-dark.svg" alt="Snake de contribuciones" width="100%" />
-  </picture>
-</p>
-
----
 
 ## 🧠 Competencias
 
